@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Anime Quest</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+    <div class="app">
+
+        <header>
+
+            <h1>⚔ ANIME QUEST</h1>
+
+            <p>
+                Complete your tasks. Reveal your character.
+            </p>
+
+        </header>
+
+
+        <!-- DAY NAVIGATION -->
+
+        <div class="day-navigation">
+
+            <button id="previousDayBtn">
+                ← Previous
+            </button>
+
+
+            <div class="day-display">
+
+                <span class="day-label">
+                    DAY
+                </span>
+
+                <strong id="topDayNumber">
+                    1
+                </strong>
+
+            </div>
+
+
+            <button id="nextDayBtn">
+                Next →
+            </button>
+
+        </div>
+
+
+        <!-- MAIN -->
+
+        <main>
+
+
+            <!-- CHARACTER -->
+
+            <section class="character-section">
+
+                <div class="character-display">
+
+                    <img
+                        id="characterImage"
+                        src=""
+                        alt="Character"
+                    >
+
+
+                    <div
+                        id="imagePlaceholder"
+                        class="loading-character"
+                    >
+                        Add at least 2 tasks
+                    </div>
+
+
+                    <div id="pixelOverlay"></div>
+
+                </div>
+
+
+                <h2 id="characterDay">
+                    Day 1
+                </h2>
+
+
+                <div
+                    id="characterName"
+                    class="character-name"
+                >
+                    Naruto Uzumaki
+                </div>
+
+
+                <div class="progress-info">
+
+                    <span id="taskProgress">
+                        0 / 0 Tasks
+                    </span>
+
+                </div>
+
+
+                <div class="progress-bar">
+
+                    <div
+                        id="progressBar"
+                        class="progress-fill"
+                    ></div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- TASKS -->
+
+            <section class="tasks-section">
+
+
+                <div class="section-title">
+
+                    <h2>
+                        Today's Quests
+                    </h2>
+
+
+                    <button id="addTaskBtn">
+                        + Add Task
+                    </button>
+
+                </div>
+
+
+                <!-- TASKS WILL APPEAR HERE -->
+
+                <div id="taskList"></div>
+
+
+                <!-- COLLECT BUTTON -->
+
+                <button
+                    id="collectCharacterBtn"
+                    class="collect-button"
+                    disabled
+                >
+                    🔒 Add At Least 2 Tasks
+                </button>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <div id="toast"></div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
