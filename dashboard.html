@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>My Dashboard</title>
+
+    <link
+        rel="stylesheet"
+        href="dashboard.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <header class="dashboard-header">
+
+        <div class="header-label">
+            PERSONAL SPACE
+        </div>
+
+        <h1>
+            MY DASHBOARD
+        </h1>
+
+        <p>
+            Build your day. Complete your quests. Become stronger.
+        </p>
+
+    </header>
+
+
+    <main class="dashboard-container">
+
+
+        <div class="dashboard-grid">
+
+
+            <!-- DAILY QUEST -->
+
+            <div class="dashboard-card daily-quest-card">
+
+                <div class="card-icon">
+                    ⚔️
+                </div>
+
+
+                <div class="card-content">
+
+                    <div class="card-category">
+                        PRODUCTIVITY
+                    </div>
+
+
+                    <h2>
+                        Daily Quest
+                    </h2>
+
+
+                    <p>
+                        Complete your daily tasks and reveal your anime character.
+                    </p>
+
+
+                    <a
+                        href="daily-quest/index.html"
+                        class="open-quest-btn"
+                    >
+                        Open Daily Quest
+                        <span>→</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- STUDY -->
+
+            <div class="dashboard-card">
+
+                <div class="card-icon">
+                    📚
+                </div>
+
+
+                <div class="card-content">
+
+                    <div class="card-category">
+                        PRODUCTIVITY
+                    </div>
+
+
+                    <h2>
+                        Study Tracker
+                    </h2>
+
+
+                    <p>
+                        Track your study sessions, subjects and progress.
+                    </p>
+
+
+                    <span class="coming-soon">
+                        Coming Soon
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- FITNESS -->
+
+            <div class="dashboard-card">
+
+                <div class="card-icon">
+                    💪
+                </div>
+
+
+                <div class="card-content">
+
+                    <div class="card-category">
+                        LIFESTYLE
+                    </div>
+
+
+                    <h2>
+                        Fitness
+                    </h2>
+
+
+                    <p>
+                        Track workouts, exercises and daily activity.
+                    </p>
+
+
+                    <span class="coming-soon">
+                        Coming Soon
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ANIME TRACKER -->
+
+            <div class="dashboard-card">
+
+                <div class="card-icon">
+                    🎬
+                </div>
+
+
+                <div class="card-content">
+
+                    <div class="card-category">
+                        ENTERTAINMENT
+                    </div>
+
+
+                    <h2>
+                        Anime Tracker
+                    </h2>
+
+
+                    <p>
+                        Keep track of anime you're watching, completed and planning to watch.
+                    </p>
+
+
+                    <span class="coming-soon">
+                        Coming Soon
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- HABIT -->
+
+            <div class="dashboard-card">
+
+                <div class="card-icon">
+                    🔥
+                </div>
+
+
+                <div class="card-content">
+
+                    <div class="card-category">
+                        PRODUCTIVITY
+                    </div>
+
+
+                    <h2>
+                        Habit Tracker
+                    </h2>
+
+
+                    <p>
+                        Build streaks and maintain your daily habits.
+                    </p>
+
+
+                    <span class="coming-soon">
+                        Coming Soon
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- NOTES -->
+
+            <div class="dashboard-card">
+
+                <div class="card-icon">
+                    📝
+                </div>
+
+
+                <div class="card-content">
+
+                    <div class="card-category">
+                        PERSONAL
+                    </div>
+
+
+                    <h2>
+                        Notes
+                    </h2>
+
+
+                    <p>
+                        Keep your ideas, plans and important notes.
+                    </p>
+
+
+                    <span class="coming-soon">
+                        Coming Soon
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- COLLECTION -->
+
+        <section class="collection-section">
+
+
+            <div class="collection-header">
+
+                <div class="card-category">
+                    YOUR COLLECTION
+                </div>
+
+
+                <h2>
+                    Collected Characters
+                </h2>
+
+
+                <p id="collectionCount">
+                    0 characters collected
+                </p>
+
+            </div>
+
+
+            <div
+                id="collectionGrid"
+                class="collection-grid"
+            ></div>
+
+
+            <div
+                id="emptyCollection"
+                class="empty-collection"
+            >
+
+                <p>
+                    No characters collected yet.
+                </p>
+
+                <p>
+                    Complete your first quest! ⚔️
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <footer class="dashboard-footer">
+
+        MY PERSONAL SYSTEM • BUILDING ONE DAY AT A TIME
+
+    </footer>
+
+
+    <script src="dashboard.js"></script>
+
+</body>
+
+</html>
